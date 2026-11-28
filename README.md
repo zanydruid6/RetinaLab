@@ -69,4 +69,3 @@ Project StructureTextRetinaLab/
 ButtonActionLoad Image...Open your own fundus photographLoad Real SampleLoad included real fundus images▶ Analyze AllRun the full analysis pipelineSegment VesselsRun vessel segmentation onlyDetect Optic Disc / CupDetect disc, cup and compute CDRDetect LesionsDetect microaneurysms and hemorrhagesExport Report + OverlaySave results and reportUse the checkboxes on the left panel to show or hide overlays (vessels, optic disc, cup, lesions).Sample ImagesTwo real public-domain fundus photographs are included:
 fundus_normal_1.jpg
 fundus_normal_2.jpg
-You can also load any of your own fundus images (JPG, PNG, or TIF).LicenseThis project is released under the MIT License.AuthorEducational MATLAB project for medical image analysis.
