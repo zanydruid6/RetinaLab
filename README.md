@@ -1,71 +1,99 @@
-Project NameRetinaLab — Advanced Retinal Fundus Image AnalysisFile locationText/home/workdir/artifacts/RetinaLab_GitHub/README.mdUpdated zip for GitHubText/home/workdir/artifacts/RetinaLab_GitHub.zipHere is the full README content:Markdown# RetinaLab — Advanced Retinal Fundus Image Analysis
+![RetinaLab: Advanced Retinal Fundus Image Analysis cover](cover.png)
 
-![MATLAB](https://img.shields.io/badge/MATLAB-R2020b+-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Status](https://img.shields.io/badge/Status-Educational-green.svg)
+<div align="center">
 
-**RetinaLab** is a modern MATLAB application for retinal fundus image analysis.  
-It provides vessel segmentation, optic disc and cup detection, lesion analysis, and clinical risk indicators through a clean dark-themed graphical user interface.
+# RetinaLab: Advanced Retinal Fundus Image Analysis
 
-> **Disclaimer**  
-> This is an educational and research prototype only.  
-> It is **not** a medical device and must **not** be used for clinical diagnosis or treatment decisions.
+**A MATLAB application for retinal fundus image analysis: vessels, optic disc and cup, lesions, and clinical risk indicators.**
+
+![Fundus](https://img.shields.io/badge/Imaging-Retinal_Fundus-9f1239?style=for-the-badge)
+![MATLAB version](https://img.shields.io/badge/MATLAB-R2020b%2B-orange?style=for-the-badge)
+[![MATLAB](https://img.shields.io/badge/MATLAB-e16737?style=for-the-badge)](https://github.com/zanydruid6/RetinaLab)
+[![Stars](https://img.shields.io/github/stars/zanydruid6/RetinaLab?style=for-the-badge)](https://github.com/zanydruid6/RetinaLab/stargazers)
+[![Forks](https://img.shields.io/github/forks/zanydruid6/RetinaLab?style=for-the-badge)](https://github.com/zanydruid6/RetinaLab/forks)
+[![Last commit](https://img.shields.io/github/last-commit/zanydruid6/RetinaLab?style=for-the-badge)](https://github.com/zanydruid6/RetinaLab/commits)
+![Status](https://img.shields.io/badge/Status-Educational_%2F_Research-blue?style=for-the-badge)
+
+[Repository](https://github.com/zanydruid6/RetinaLab)
+
+</div>
 
 ---
+
+## Overview
+
+RetinaLab is a modern MATLAB application for retinal fundus image analysis. It provides vessel segmentation, optic disc and cup detection, lesion analysis, and clinical risk indicators through a clean dark-themed graphical user interface, with interactive coloured overlays and an exportable analysis report.
 
 ## Features
 
-- **Vessel Segmentation** using multi-scale enhancement and morphological cleaning
-- **Optic Disc & Cup Detection** with automatic Cup-to-Disc Ratio (CDR)
-- **Microaneurysm and Hemorrhage Detection**
-- **Advanced Metrics**
-  - Vessel Tortuosity Index
-  - Image Quality Score
-  - Central vs Peripheral vessel density
-  - Lesion Load Index
-  - RetinaLab Composite Score (unique combined biomarker)
-- **Risk Scores** for Glaucoma and Diabetic Retinopathy
-- Interactive colored overlays with opacity control
-- Real sample fundus images included
-- Exportable analysis report
+- **Vessel segmentation** using multi-scale enhancement and morphological cleaning.
+- **Optic disc and cup detection** with automatic cup-to-disc ratio (CDR).
+- **Microaneurysm and haemorrhage detection.**
+- **Advanced metrics:** vessel tortuosity index, image quality score, central vs peripheral vessel density, lesion load index, and a RetinaLab composite score (combined biomarker).
+- **Risk scores** for glaucoma and diabetic retinopathy.
+- Interactive coloured overlays with opacity control (vessels, optic disc, cup, lesions).
+- Real sample fundus images included.
+- Exportable analysis report.
 
----
+## Tech stack
 
-## Requirements
+| Layer | Technology |
+|---|---|
+| Language | MATLAB R2020b or newer (R2022a+ recommended) |
+| Required toolbox | Image Processing Toolbox |
+| Entry points | `START_HERE.m`, `RetinaLab.m` |
 
-- MATLAB R2020b or newer (recommended R2022a+)
-- Image Processing Toolbox
+## How to run
 
----
+The code is packaged in this repository as `RetinaLab_Flat.zip`:
 
-## Quick Start
+```bash
+git clone https://github.com/zanydruid6/RetinaLab.git
+cd RetinaLab
+# unzip RetinaLab_Flat.zip, then open the extracted folder in MATLAB
+```
 
-1. Clone or download this repository
-2. Open MATLAB
-3. Navigate into the project folder
-4. Run one of the following:
+Then in MATLAB, from the extracted project folder:
 
 ```matlab
-START_HEREorMatlabRetinaLab
-Click Load Real Sample or Load Image...
-Click ▶ Analyze All
-Project StructureTextRetinaLab/
-├── START_HERE.m              % Easiest way to launch the app
-├── RetinaLab.m               % Main launcher
-├── mainGUI.m                 % Complete graphical user interface
-├── advancedMetrics.m         % Unique advanced biomarkers
-├── assessRisk.m              % Risk score calculation
-├── detectLesions.m           % Microaneurysm & hemorrhage detection
-├── detectOpticDiscCup.m      % Optic disc, cup and CDR
-├── generateReport.m          % Text report generator
-├── generateSampleFundus.m    % Synthetic image generator (optional)
-├── preprocessFundus.m        % Image preprocessing
-├── segmentVessels.m          % Vessel segmentation
-├── testCore.m                % Non-GUI test script
-├── fundus_normal_1.jpg       % Real sample image
-├── fundus_normal_2.jpg       % Real sample image
-└── samples_real/             % Additional sample imagesHow to Use
+START_HERE
+% or
+RetinaLab
+```
 
-ButtonActionLoad Image...Open your own fundus photographLoad Real SampleLoad included real fundus images▶ Analyze AllRun the full analysis pipelineSegment VesselsRun vessel segmentation onlyDetect Optic Disc / CupDetect disc, cup and compute CDRDetect LesionsDetect microaneurysms and hemorrhagesExport Report + OverlaySave results and reportUse the checkboxes on the left panel to show or hide overlays (vessels, optic disc, cup, lesions).Sample ImagesTwo real public-domain fundus photographs are included:
-fundus_normal_1.jpg
-fundus_normal_2.jpg
+Click **Load Real Sample** or **Load Image**, then **Analyze All** to run the full pipeline. You can also run vessel segmentation, optic disc / cup detection, or lesion detection individually, toggle overlays with the checkboxes, and export the report plus overlay.
+
+## Project structure (inside the zip)
+
+```text
+RetinaLab/
+  START_HERE.m              easiest way to launch the app
+  RetinaLab.m               main launcher
+  mainGUI.m                 complete graphical user interface
+  segmentVessels.m          vessel segmentation
+  detectOpticDiscCup.m      optic disc, cup and CDR
+  detectLesions.m           microaneurysm and haemorrhage detection
+  advancedMetrics.m         advanced biomarkers
+  assessRisk.m              risk score calculation
+  preprocessFundus.m        image preprocessing
+  generateReport.m          text report generator
+  generateSampleFundus.m    synthetic image generator (optional)
+  testCore.m                non-GUI test script
+  fundus_normal_1.jpg       real sample image
+  fundus_normal_2.jpg       real sample image
+  samples_real/             additional sample images
+```
+
+Two real public-domain fundus photographs are included as samples.
+
+---
+
+## Author
+
+**Hafizur Rahman Chowdhury** ([@zanydruid6](https://github.com/zanydruid6))
+
+Medical Physics and Biomedical Instrumentation, Tampere University.
+
+## Disclaimer
+
+This project is for **educational and research use only**. It is not a medical device, is not clinically validated, and must not be used for clinical diagnosis, treatment planning, or patient-care decisions without independent verification by qualified professionals using commissioned, validated systems.
